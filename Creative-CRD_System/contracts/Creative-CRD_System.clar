@@ -262,7 +262,6 @@
         (ok tx-id)
     )
 )
-
 ;; Distribute royalties for specific content
 (define-public (distribute-royalties (content-id uint))
     (let ((content-data (unwrap! (map-get? content-registry { content-id: content-id }) ERR_NOT_FOUND))
