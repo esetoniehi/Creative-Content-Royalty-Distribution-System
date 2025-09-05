@@ -226,7 +226,6 @@
         (ok true)
     )
 )
-
 ;; Add revenue to content
 (define-public (add-revenue (content-id uint) (amount uint))
     (let ((content-data (unwrap! (map-get? content-registry { content-id: content-id }) ERR_NOT_FOUND))
