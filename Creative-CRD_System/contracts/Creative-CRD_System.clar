@@ -329,7 +329,6 @@
         (ok true)
     )
 )
-
 ;; Withdraw user balance
 (define-public (withdraw-balance (amount uint))
     (let ((user-balance (get-user-balance tx-sender)))
