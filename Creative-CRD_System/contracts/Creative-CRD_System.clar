@@ -346,7 +346,6 @@
         (ok amount)
     )
 )
-
 ;; Update content status
 (define-public (update-content-status (content-id uint) (is-active bool))
     (let ((content-data (unwrap! (map-get? content-registry { content-id: content-id }) ERR_NOT_FOUND)))
