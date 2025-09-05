@@ -146,7 +146,6 @@
         (ok (var-get current-timestamp))
     )
 )
-
 ;; Register new content
 (define-public (register-content 
     (title (string-ascii 256))
