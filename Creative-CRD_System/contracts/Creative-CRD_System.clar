@@ -54,7 +54,6 @@
     { user: principal }
     { balance: uint }
 )
-
 ;; Revenue transactions log
 (define-map revenue-transactions
     { content-id: uint, tx-id: uint }
