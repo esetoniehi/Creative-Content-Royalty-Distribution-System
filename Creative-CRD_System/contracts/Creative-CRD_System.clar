@@ -291,7 +291,6 @@
         (ok pending-amount)
     )
 )
-
 ;; Distribute specific amount to a stakeholder
 (define-public (distribute-to-stakeholder 
     (content-id uint) 
