@@ -360,7 +360,6 @@
         (ok true)
     )
 )
-
 ;; Transfer contract ownership
 (define-public (transfer-ownership (new-owner principal))
     (begin
