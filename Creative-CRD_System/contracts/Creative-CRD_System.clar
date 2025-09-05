@@ -139,7 +139,6 @@
 )
 
 ;; Public functions
-
 ;; Manual timestamp increment (for testing/demo purposes)
 (define-public (increment-timestamp)
     (begin
