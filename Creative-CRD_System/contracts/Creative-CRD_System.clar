@@ -64,7 +64,6 @@
         distributed: bool
     }
 )
-
 ;; Private functions (defined before use)
 (define-private (is-contract-owner (user principal))
     (is-eq user (var-get contract-owner))
