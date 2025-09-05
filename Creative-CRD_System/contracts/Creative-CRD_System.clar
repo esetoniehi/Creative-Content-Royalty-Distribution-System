@@ -40,7 +40,6 @@
         total-earned: uint
     }
 )
-
 ;; Content earnings tracking
 (define-map content-earnings
     { content-id: uint }
