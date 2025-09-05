@@ -184,7 +184,6 @@
         (ok content-id)
     )
 )
-
 ;; Add stakeholder to content
 (define-public (add-stakeholder 
     (content-id uint)
