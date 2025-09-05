@@ -49,7 +49,6 @@
         pending-distribution: uint
     }
 )
-
 ;; User balances for withdrawal
 (define-map user-balances
     { user: principal }
